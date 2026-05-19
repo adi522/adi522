@@ -3,11 +3,11 @@
 
 - 🌱 I’m currently learning **React.js**
 
-- 👨‍💻 All of my projects are available at [https://magical-maamoul-87eeb2.netlify.app/](https://magical-maamoul-87eeb2.netlify.app/)
+- 👨‍💻 All of my projects are available at [https://my-portfolio-tau-azure-tq6jbu4bgx.vercel.app/)
 
 - 📫 How to reach me **adityanagmal1244@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1TS-PfK93501Feg1wAJaBB64QQSz9x999/view?usp=sharinghttps://drive.google.com/file/d/1TS-PfK93501Feg1wAJaBB64QQSz9x999/view?usp=sharing)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1oa9oyZWm_lIBk7THsrzlc4H3calVDlvL/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
