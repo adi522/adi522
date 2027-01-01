@@ -8,9 +8,7 @@ Full-stack developer in Pune, India, about two years in. I build React and TypeS
 
 ## Projects
 
-- **[online-store](https://github.com/adi522/online-store)** - React and Tailwind storefront with routing, context-managed state and an axios API layer for creating, editing and deleting items; live demo on Vercel.
-- **[Movie_app](https://github.com/adi522/Movie_app)** - movie home page built with React 19, Vite and Tailwind CSS.
-- **[banking-management](https://github.com/adi522/banking-management)** - Java desktop banking system for accounts, deposits, withdrawals and customer records.
+- **[CineChat](https://github.com/adi522/cinechat)** - Browse a TMDB film catalogue and ask questions answered from retrieved film data, with TMDB citations and a refusal when the index has no support. Built with React, Vite, Tailwind CSS and a Node serverless API; uses a local BM25 index with weighted film fields.
 
 ## Links
 
