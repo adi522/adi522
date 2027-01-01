@@ -9,7 +9,7 @@ Full-stack developer in Pune, India, about two years in. I build React and TypeS
 ## Projects
 
 - **[CineChat](https://github.com/adi522/cinechat)** - Browse a TMDB film catalogue and ask questions answered from retrieved film data, with TMDB citations and a refusal when the index has no support. Built with React, Vite, Tailwind CSS and a Node serverless API; uses a local BM25 index with weighted film fields.
-- **[Chat with your documents](https://ragdoc-psi.vercel.app/)** - Upload PDFs and ask questions; it answers with citations checked against the source passages and refuses when the documents do not cover the question. Built with Next.js, React and a Node serverless API; Gemini handles embeddings and chat, with vectors kept in the browser.
+- **[Chat with your documents](https://ragdoc-psi.vercel.app/)** - Upload PDFs and ask questions; it answers with citations checked against the source passages and refuses when the documents do not cover the question. Built with Next.js, React and a Node serverless API; Gemini handles embeddings and chat, with vectors kept in the browser. ([repo](https://github.com/adi522/ragdoc))
 
 ## Links
 
