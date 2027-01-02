@@ -22,6 +22,7 @@ Full-stack developer in Pune, India, about two years in. I build React and TypeS
 
 ## Links
 
+- Resume - https://drive.google.com/file/d/1pjxMpEEVR70NzIpYZfAxSKMTkATTzOSz/view?usp=sharing
 - Portfolio - https://my-portfolio-tau-azure-tq6jbu4bgx.vercel.app/
 - LinkedIn - https://linkedin.com/in/aditya-nagmal-
 - Email - adityanagmal1244@gmail.com
